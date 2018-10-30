@@ -1,4 +1,5 @@
 Welcome to the Contributary wiki!
+![Contributary](https://s3.amazonaws.com/hosted.contributary.community/media/contributary-logo.png)
 
 [Contributary](https://www.contributary.community/) is a web application to help open source connect with the open source community.  The web application serves the purpose of providing an interface designed to help make the search for open source project and issues as easy to work on as possible.
 
