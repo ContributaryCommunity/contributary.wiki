@@ -28,10 +28,10 @@ Where all the action is.  This page provides the basic experience to all users
 1. Browse issues
 
 #### Features
-1. Issues should display relevant meta data like labels, 
+1. Issues should display relevant meta data like labels (in a nice card style dropdown / shelf?)
 1. Filter options can include
- - Only showing issues with the label `good first issue`
- - ???
+   - Only showing issues with the label `good first issue`
+   - ???
 
 ### About
 Status: Proposal
@@ -50,9 +50,8 @@ Status: Blocked (designs)
 ### Footer 
 Status: Blocked (designs)
 
-## Navigation [Proposal]
-
-## Pages
+## Navigation
+Status: Blocked (designs)
 
 # Long Term Goals
 TODO
