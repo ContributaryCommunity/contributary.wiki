@@ -1,5 +1,7 @@
 ## Overview
-This wiki space will cover the high-level architecture for the Contributary website project, covering both the frontend and backend architectures.
+This wiki  will cover the high-level architecture for the [Contributary website project](https://www.contributary.community/), focusing on how the services are deployed and organized.
+
+For information on the particular stacks used for developing the front and backend, see the [Onboarding Guide](Onboarding-Guide.md).
 
 ## Infrastructure
 The Contributary website will be hosted in [Amazon Web Services](https://aws.amazon.com/) (AWS), utilizing a number of its most popular and practical services to manage the application's overall operations.
@@ -13,7 +15,7 @@ The Contributary website will be hosted in [Amazon Web Services](https://aws.ama
 * [Lambda](https://aws.amazon.com/lambda/) - "Functions" as a service, providing the capability to execute specific code only when needed, without having to provision a server
 
 ### Network Diagram
-![Network Diagram](https://s3.amazonaws.com/hosted.pvdgeeks.org/wiki/pvdgeeks-technical-architecture.png)
+![Contributary Network Diagram](images/network-diagram.png)
 
 ### Development Environment
 The development environment will comprise of two principal services, [GitHub](https://github.com/) and [CircleCI](https://circleci.com/).
@@ -26,11 +28,11 @@ Continuous Integration (CI) is the practice of continually building a project on
 
 CircleCI is a managed CI service that aims to make setting up CI easy.  Projects will use a [YAML](https://en.wikipedia.org/wiki/YAML) file to version control the build configuration including the build environment (Operating System, build runtime, installing dependencies) and the build steps to execute (linting, packaging, unit testing, etc).
 
-CircleCI will also be used to deploy code into S3 and EC2 for continuous delivery.  For more information on this, see the [Release Management](https://github.com/ProvidenceGeeks/website-docs/wiki/Release-Management) documentation.
+CircleCI will also be used to deploy code into S3 and EC2 for continuous delivery.  For more information on this, see the [Release Management](/Release-Management.md) documentation.
 
 ### Production Environment
 Referencing the above network diagram, this is the general flow of data starting from the top
-1.  User loads the website domain URL [https://www.contributary.community](https://www.contributary.community)
+1.  User loads the website URL [https://www.contributary.community](https://www.contributary.community)
 1.  DNS will route the request to Route 53
 1.  Route 53 will forward the request to CloudFront (prod distribution)
 1.  CloudFront will route requests one of two ways:
@@ -53,7 +55,7 @@ API Gateway is setup with two stages, one as a stage environment, and one for th
 
 #### Lambda will be responsible for two things:
 1. Executing on a [cron](https://en.wikipedia.org/wiki/Cron) to fetch latest topology data from the repository dedicated repository in GitHub and put it in S3
-1. Acting as an API endpoint (_/api/topology_) for API Gateway to return data put into S3
+1. Acting as an endpoint (_/api/topology_) for API Gateway to return data put into S3
 
 ### Staging Environment
 Staging will essentially be a second UI / frontend environment running on top of the same production infrastucture and services.  Referencing the network diagram:
@@ -72,7 +74,7 @@ The frontend webapp will be a simple static site intended to interact with backe
 * Build Tool: [webpack](webpack.js.org)
 
 ## Backend API(s) / Lmabda
-The backend API(s) will be responsible for managing access to data needed for client browsers and devices, using a RESTful URL design.  The intent is for clients to interact with these APIs only, instead of having to access external data sources directly.  For more information on the APIs available and how they work and how to use them, please see the [API Design](API-Design.md) docs.
+The backend API(s) will be responsible for managing access to data needed for client browsers and devices, using a RESTful URL scheme.  The intent is for clients to interact with these APIs only, instead of having to access external data sources directly.  For more information on the APIs available and how they work and how to use them, please see the [API Design](API-Design.md) docs.
 
 * Language: JavaScript
 * Library / Framework: [Express](https://expressjs.com/) 
