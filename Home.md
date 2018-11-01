@@ -5,7 +5,7 @@ Welcome to the Contributary wiki!
 The web application serves the purpose of providing an interface designed to help make the search for open source projects and issues as easy as possible.
 
 # Roadmap
-What exists in the current repository is only a POC and is only intended to be run locally and at this time is only intended as a POC.
+At this time, a basic POC running locally has been developed, and the plan is now be to get it deployed into an environment along with all the various backend services and infrastructure that entails.
 
 1. [The short term goal](https://github.com/orgs/ContributaryCommunity/projects/2) is to deploy a version of the POC into a live environment via CI / CD and add some features / styles to it.
 1. There will then be [a beta / feedback period](https://github.com/orgs/ContributaryCommunity/projects/3).
