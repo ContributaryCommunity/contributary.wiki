@@ -10,7 +10,7 @@ A simple `GET` request to return the available topologies and hierarchies.
 
 ### /topology
 ```shell
-curl http://stage.contributary.community/api/topology
+curl http://www.contributary.community/api/topology
 {"isBase64Encoded":false,"statusCode":200,"headers":{},"body":{"language":{"c":{"label":"C","projects":[{"name":"Git","type":"org","repositories":["*"]},{"name":"Torvalds","type":"user","repositories":[{"name":"linux"}]}]},"go":{"label":"Go","projects":[{"name":"Docker","type":"org","repositories":["*"]}]},"java":{"label":"Java","projects":[{"name":"JenkinsCI","type":"org","repositories":["*"]},{"name":"KenzanLabs","type":"org","repositories":["*"]},{"name":"Netflix","type":"org","repositories":["*"]}]},"javascript":{"label":"JavaScript","projects":[{"name":"Babel","type":"org","repositories":["*"]},{"name":"ContributaryCommunity","type":"org","repositories":["*"]},{"name":"DevelopIt","type":"user","repositories":["*"]},{"name":"Facebook","type":"org","repositories":["*"]},{"name":"jamiebuilds","type":"user","repositories":["*"]},{"name":"Microsoft","type":"org","repositories":["*"]},{"name":"NodeJS","type":"org","repositories":["*"]},{"name":"npm","type":"org","repositories":["*"]},{"name":"PayPal","type":"org","repositories":["*"]},{"name":"Polymer","type":"org","repositories":["*"]},{"name":"ProjectEvergreen","type":"org","repositories":["*"]},{"name":"ProvidenceGeeks","type":"org","repositories":["*"]},{"name":"TheGreenhouseIO","type":"org","repositories":["*"]},{"name":"thescientist13","type":"user","repositories":[{"name":"github-dashboard"}]},{"name":"VueJS","type":"org","repositories":["*"]},{"name":"webpack","type":"org","repositories":["*"]},{"name":"YarnPkg","type":"org","repositories":["*"]}]},"php":{"label":"PHP","projects":[{"name":"composer","type":"org","repositories":["*"]},{"name":"laravel","type":"org","repositories":["*"]}]}}}}
 ```
 
@@ -20,11 +20,11 @@ This is only a proxy to the GitHub API but right now supports searching by repos
 ### /repositories
 https://developer.github.com/v3/repos/#get
 ```shell
-$ curl -v 'http://stage.contributary.mmunity/api/github/issues?projectName=ContributaryCommunity&repoName=www.contributary.community'
+$ curl -v 'http://www.contributary.mmunity/api/github/issues?projectName=ContributaryCommunity&repoName=www.contributary.community'
 ```
 
 ### /issues
 https://developer.github.com/v3/issues/
 ```shell
-curl -v 'http://stage.contributary.community/api/github/issues?projectName=ContributaryCommunity&repoName=www.contributary.community'
+curl -v 'http://www.contributary.community/api/github/issues?projectName=ContributaryCommunity&repoName=www.contributary.community'
 ```
